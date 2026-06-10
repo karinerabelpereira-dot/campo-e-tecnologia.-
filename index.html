@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Forte e Futuro Sustentável</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f4f9f4;
+color:#222;
+}
+
+/* HEADER com ceifa (colheitadeira de trigo) */
+header{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.6), rgba(0,90,0,0.6)),
+url("https://images.unsplash.com/photo-1605000797499-95a51c5269ae?auto=format&fit=crop&w=1600&q=80");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+header h1{
+font-size:48px;
+}
+
+/* MENU */
+nav{
+background:black;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#7CFC00;
+}
+
+/* SEÇÕES */
+section{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+}
+
+h2{
+color:green;
+border-left:5px solid green;
+padding-left:10px;
+}
+
+p{
+line-height:1.8;
+text-align:justify;
+}
+
+/* IMAGENS */
+img{
+width:100%;
+max-width:750px;
+display:block;
+margin:20px auto;
+border-radius:10px;
+}
+
+/* QUIZ */
+.quiz{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+button{
+background:green;
+color:white;
+border:none;
+padding:10px;
+margin-top:10px;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:#0b4d0b;
+}
+
+/* COLHEITADEIRA */
+.jogo{
+background:white;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+#fala{
+background:#e8ffe8;
+padding:15px;
+border-left:5px solid green;
+margin:10px auto;
+max-width:600px;
+font-weight:bold;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div>
+<h1>🌱 Agro Forte e Futuro Sustentável</h1>
+<p>Equilíbrio entre produção e meio ambiente</p>
+</div>
+</header>
+
+<nav>
+<a href="#agro">Agro</a>
+<a href="#alimentos">Alimentos</a>
+<a href="#tecnologia">Tecnologia</a>
+<a href="#meioambiente">Meio Ambiente</a>
+<a href="#quiz">Quiz</a>
+</nav>
+
+<section id="agro">
+<h2>O Agro no Brasil</h2>
+
+<p>
+O agronegócio é uma das principais forças econômicas do Brasil.
+Ele produz alimentos como soja, trigo, milho, carne e leite que abastecem o país e o mundo.
+</p>
+
+<img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1200&q=80">
+</section>
+
+<section id="alimentos">
+<h2>Alimentos que vêm do campo</h2>
+
+<p>
+Do campo saem diversos alimentos essenciais: arroz, feijão, soja, trigo, carne bovina,
+frango, leite, frutas e vegetais. Eles chegam às cidades através do transporte e distribuição.
+</p>
+
+<img src="https://images.unsplash.com/photo-1604908177522-0404f2d6a9f0?auto=format&fit=crop&w=1200&q=80">
+</section>
+
+<section id="tecnologia">
+<h2>Tecnologia no Agronegócio</h2>
+
+<p>
+A tecnologia ajuda o agricultor com drones, sensores, GPS e máquinas modernas.
+Isso aumenta a produção e reduz desperdícios.
+</p>
+
+<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80">
+</section>
+
+<section id="meioambiente">
+<h2>Meio Ambiente e Consequências</h2>
+
+<p>
+O agro precisa de equilíbrio com a natureza. O desmatamento pode causar perda de biodiversidade,
+mudanças climáticas e desequilíbrio do solo.
+</p>
+
+<p>
+A poluição do solo e da água também afeta a produção agrícola e a qualidade de vida.
+Por isso, práticas sustentáveis são essenciais.
+</p>
+</section>
+
+<section>
+<h2>Práticas Sustentáveis</h2>
+
+<p>
+O uso consciente da água, rotação de culturas e preservação de áreas verdes ajudam
+a manter o equilíbrio entre produção e meio ambiente.
+</p>
+</section>
+
+<section>
+<h2>Colheitadeira no Campo</h2>
+
+<div class="jogo">
+
+<div style="font-size:80px;">🚜</div>
+
+<div id="fala">
+A agricultura precisa de equilíbrio para continuar produzindo!
+</div>
+
+<button onclick="iniciar()">Iniciar Perguntas</button>
+
+<div id="area"></div>
+
+</div>
+</section>
+
+<section id="quiz">
+<h2>Quiz do Agro</h2>
+
+<div class="quiz">
+
+<p>1. Qual alimento vem do campo?</p>
+<input type="radio" name="q1" value="0"> Celular<br>
+<input type="radio" name="q1" value="1"> Soja<br>
+
+<p>2. O que ajuda o agricultor?</p>
+<input type="radio" name="q2" value="0"> Drone<br>
+<input type="radio" name="q2" value="1"> TV antiga<br>
+
+<p>3. O que o desmatamento causa?</p>
+<input type="radio" name="q3" value="1"> Impacto ambiental<br>
+<input type="radio" name="q3" value="0"> Mais saúde<br>
+
+<button onclick="verificar()">Ver resultado</button>
+
+<p id="resultado"></p>
+
+</div>
+</section>
+
+<footer>
+Agro Forte e Futuro Sustentável 🌱
+</footer>
+
+<script>
+
+/* QUIZ */
+function verificar(){
+
+let pontos=0;
+
+let q1=document.querySelector('input[name="q1"]:checked');
+let q2=document.querySelector('input[name="q2"]:checked');
+let q3=document.querySelector('input[name="q3"]:checked');
+
+if(!q1||!q2||!q3){
+document.getElementById("resultado").innerHTML="Responda tudo!";
+return;
+}
+
+pontos+=Number(q1.value);
+pontos+=Number(q2.value);
+pontos+=Number(q3.value);
+
+document.getElementById("resultado").innerHTML=
+"Você acertou "+pontos+" de 3";
+}
+
+/* PERGUNTAS DA COLHEITADEIRA */
+let perguntas=[
+{
+p:"Qual alimento vem do agro?",
+op:["Soja","Plástico","Vidro"],
+c:"Soja"
+},
+{
+p:"O que ajuda no campo?",
+op:["Drone","Bola","Livro"],
+c:"Drone"
+},
+{
+p:"O que o desmatamento causa?",
+op:["Desequilíbrio ambiental","Mais água","Mais floresta"],
+c:"Desequilíbrio ambiental"
+}
+];
+
+let i=0;
+
+function iniciar(){
+i=0;
+mostrar();
+}
+
+function mostrar(){
+
+if(i>=perguntas.length){
+document.getElementById("fala").innerHTML="🏆 Você terminou!";
+document.getElementById("area").innerHTML="";
+return;
+}
+
+let q=perguntas[i];
+
+let html="<h3>"+q.p+"</h3>";
+
+q.op.forEach(o=>{
+html+=`<button onclick="responder('${o}')">${o}</button>`;
+});
+
+document.getElementById("area").innerHTML=html;
+}
+
+function responder(r){
+
+let correta=perguntas[i].c;
+
+if(r===correta){
+document.getElementById("fala").innerHTML="✅ Certo!";
+}else{
+document.getElementById("fala").innerHTML="❌ Errado! Era "+correta;
+}
+
+i++;
+setTimeout(mostrar,1500);
+}
+
+</script>
+
+</body>
+</html>
